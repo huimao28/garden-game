@@ -1,7 +1,10 @@
 # Four-Season Plot
 
-A gardening game for the make.fun bounty
-`best-gardening-game-20261201-2200`. Plant, water and harvest across a
+[![make.fun](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/c/best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/huimao28/garden-game/rank.svg)](https://make.fun/c/best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/huimao28/garden-game/reward.svg)](https://make.fun/c/best-gardening-game-20261201-2200)
+
+A gardening game built for the [make.fun best gardening game bounty](https://make.fun/c/best-gardening-game-20261201-2200). Plant, water and harvest across a
 24-day year — four seasons of six days — and earn 800 coins before the
 year ends.
 
